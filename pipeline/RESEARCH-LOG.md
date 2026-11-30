@@ -983,3 +983,133 @@ polar kits (ledger):
   interior-design-pricing-workbook     12.00  0      0.00
   insurance-agency-numbers-workbook    14.00  0      0.00
 ```
+
+## 2026-11-30
+
+```
+search console querys 2026-10-31..2026-11-27: 
+  query                                                        clicks  impr   ctr    pos
+  0.95 of an hour                                              0      1      0.0%   11.0
+  1 hour 24 min in decimal                                     0      1      0.0%   56.0
+  1 hour 25 mins in decimal                                    0      1      0.0%   58.0
+  1 hour 49 minutes in decimal                                 0      1      0.0%   52.0
+  1 hour and 20 minutes in decimal                             0      1      0.0%   56.0
+  10 30 to 4pm is how much hours in decimal                    0      1      0.0%   10.0
+  100 minus vat                                                0      1      0.0%   72.0
+  100k business loan monthly payment                           0      1      0.0%   58.0
+  11 hours 17 minutes in decimal                               0      1      0.0%   61.0
+  15 days of pto is how many hours                             0      1      0.0%   82.0
+  15 vat calculator                                            0      1      0.0%   84.0
+  2 and a half hours in decimal                                0      5      0.0%   26.0
+  2 working days                                               0      2      0.0%   53.0
+  30 days end of month                                         0      1      0.0%   82.0
+  30 days eom                                                  0      2      0.0%   76.5
+  4.15 hours in decimal                                        0      1      0.0%   26.0
+  40 working days to calendar days                             0      1      0.0%   41.0
+  5 hours and 4 minutes as a decimal                           0      1      0.0%   53.0
+  7 percent raise                                              0      1      0.0%   77.0
+  a1 vat calculator                                            0      2      0.0%   22.0
+  accrual rate for pto                                         0      1      0.0%   100.0
+  add on vat                                                   0      2      0.0%   67.5
+  add tax                                                      0      1      0.0%   35.0
+  add vat                                                      0      9      0.0%   70.4
+  add vat calculator                                           0      10     0.0%   61.0
+
+search console pages 2026-10-31..2026-11-27: 
+  page                                                         clicks  impr   ctr    pos
+  /photographer-day-rate-calculator/                           1      7      14.3%  6.1
+  /                                                            0      4      0.0%   1.0
+  /about/                                                      0      4      0.0%   7.0
+  /bar-cost-calculator/                                        0      18     0.0%   7.0
+  /billable-hours-calculator/                                  0      40     0.0%   51.7
+  /blended-rate-calculator/                                    0      27     0.0%   60.2
+  /bookkeeping-package-price-calculator/                       0      5      0.0%   80.8
+  /booth-rent-calculator/                                      0      9      0.0%   5.7
+  /break-even-roas-calculator/                                 0      254    0.0%   82.4
+  /business-loan-calculator/                                   0      21     0.0%   40.7
+  /cac-payback-calculator/                                     0      8      0.0%   78.9
+  /call-out-fee-calculator/                                    0      1      0.0%   8.0
+  /care-plan-quote-calculator/                                 0      1      0.0%   7.0
+  /cash-on-cash-return-calculator/                             0      1      0.0%   16.0
+  /cash-runway-calculator/                                     0      7      0.0%   50.4
+  /chair-utilization-calculator/                               0      4      0.0%   2.3
+  /change-order-calculator/                                    0      9      0.0%   17.8
+  /churn-rate-calculator/                                      0      11     0.0%   80.5
+  /client-hours-capacity-calculator/                           0      1      0.0%   11.0
+  /client-onboarding-fee-calculator/                           0      4      0.0%   4.3
+  /commission-calculator/                                      0      66     0.0%   72.0
+  /commission-vs-booth-rent-calculator/                        0      3      0.0%   79.3
+  /contact/                                                    0      5      0.0%   35.0
+  /contractor-markup-calculator/                               0      19     0.0%   68.3
+  /cost-per-edited-image-calculator/                           0      27     0.0%   5.7
+  inspected 10/159 (65s)
+  inspected 20/159 (130s)
+  inspected 30/159 (195s)
+  inspected 40/159 (260s)
+  inspected 50/159 (325s)
+  inspected 60/159 (390s)
+  inspected 70/159 (456s)
+  inspected 80/159 (521s)
+  inspected 90/159 (585s)
+  inspected 100/159 (650s)
+  inspected 110/159 (715s)
+  inspected 120/159 (780s)
+  inspected 130/159 (845s)
+  inspected 140/159 (910s)
+  inspected 150/159 (975s)
+  inspected 159/159 (1033s)
+
+index coverage (URL Inspection, 159 sitemap urls): 151 indexed
+  151  Submitted and indexed
+    8  Discovered - currently not indexed
+  not indexed (8):
+    /guides/rental-property-numbers-explained/  Discovered - currently not indexed
+    /discount-calculator/  Discovered - currently not indexed
+    /early-payment-discount/  Discovered - currently not indexed
+    /extra-payment-calculator/  Discovered - currently not indexed
+    /net-profit-margin-calculator/  Discovered - currently not indexed
+    /print-markup-calculator/  Discovered - currently not indexed
+    /profit-split-calculator/  Discovered - currently not indexed
+    /revenue-goal-calculator/  Discovered - currently not indexed
+  rich result problems (2):
+    /  PASS 42 issue(s)
+    /kits/  PASS 42 issue(s)
+
+cloudflare page views, last 28 days: 
+  /                                                            30
+  /inventory-turnover-calculator/                              10
+  /guides/how-to-price-legal-work-at-a-small-firm/             10
+  /early-payment-discount/                                     10
+  /pay-raise-calculator/                                       10
+  /change-order-calculator/                                    10
+  /photographer-day-rate-calculator/                           10
+  /guides/what-a-hire-really-costs/                            10
+  /cash-on-cash-return-calculator/                             10
+  /retainer-calculator/                                        10
+  /deposit-split-calculator/                                   10
+  /property/                                                   10
+
+polar kits (ledger):
+  slug                                 price  units  gross
+  freelancer-finance-kit               12.00  1      0.00
+  freelance-pricing-kit                9.00   0      0.00
+  landlord-rent-tracker                12.00  0      0.00
+  saas-metrics-dashboard               14.00  0      0.00
+  online-seller-profit-tracker         12.00  0      0.00
+  team-cost-planner                    14.00  0      0.00
+  agency-quote-profit-tracker          14.00  0      0.00
+  small-business-finance-dashboard     14.00  0      0.00
+  loan-lease-comparison-workbook       12.00  0      0.00
+  trade-job-quote-workbook             12.00  0      0.00
+  event-catering-quote-workbook        12.00  0      0.00
+  restaurant-numbers-workbook          14.00  0      0.00
+  salon-pricing-workbook               12.00  0      0.00
+  bookkeeping-pricing-workbook         14.00  0      0.00
+  msp-contract-pricing-workbook        14.00  0      0.00
+  dental-practice-numbers-workbook     14.00  0      0.00
+  law-firm-pricing-workbook            14.00  0      0.00
+  staffing-agency-margin-workbook      14.00  0      0.00
+  home-care-pricing-workbook           14.00  0      0.00
+  interior-design-pricing-workbook     12.00  0      0.00
+  insurance-agency-numbers-workbook    14.00  0      0.00
+```
