@@ -1113,3 +1113,133 @@ polar kits (ledger):
   interior-design-pricing-workbook     12.00  0      0.00
   insurance-agency-numbers-workbook    14.00  0      0.00
 ```
+
+## 2026-12-07
+
+```
+search console querys 2026-11-07..2026-12-04: 
+  query                                                        clicks  impr   ctr    pos
+  2 working days                                               0      1      0.0%   41.0
+  30 days eom                                                  0      1      0.0%   69.0
+  7 percent raise                                              0      1      0.0%   77.0
+  accrual rate for pto                                         0      1      0.0%   100.0
+  add vat                                                      0      1      0.0%   53.0
+  add vat calculator                                           0      2      0.0%   65.0
+  be roas calculator                                           0      2      0.0%   86.0
+  billable hours calculator                                    0      4      0.0%   77.5
+  blended rate in software industry                            0      1      0.0%   100.0
+  bookkeeping packages pricing calculator                      0      4      0.0%   86.3
+  break even calculator dropshipping                           0      2      0.0%   91.0
+  break even roas                                              0      4      0.0%   89.0
+  break even roas berechnen                                    0      4      0.0%   27.8
+  break even roas calculator                                   0      11     0.0%   77.7
+  break even roas formula                                      0      2      0.0%   89.0
+  breakeven roas calculator                                    0      3      0.0%   72.0
+  breakeven roas formula                                       0      3      0.0%   83.3
+  business days to calendar days                               0      2      0.0%   49.5
+  calculate apr                                                0      1      0.0%   87.0
+  calculate billable hours                                     0      1      0.0%   85.0
+  calculate business days between two dates                    0      1      0.0%   29.0
+  calculate late fee                                           0      2      0.0%   68.0
+  calculate margin from markup                                 0      2      0.0%   78.0
+  calculate mrr                                                0      1      0.0%   99.0
+  calculate pay raise percentage                               0      1      0.0%   60.0
+
+search console pages 2026-11-07..2026-12-04: 
+  page                                                         clicks  impr   ctr    pos
+  /                                                            0      7      0.0%   2.7
+  /about/                                                      0      4      0.0%   7.0
+  /bar-cost-calculator/                                        0      3      0.0%   7.0
+  /billable-hours-calculator/                                  0      6      0.0%   67.7
+  /blended-rate-calculator/                                    0      5      0.0%   83.6
+  /bookkeeping-package-price-calculator/                       0      4      0.0%   86.3
+  /break-even-roas-calculator/                                 0      32     0.0%   75.0
+  /business-loan-calculator/                                   0      3      0.0%   70.3
+  /cac-payback-calculator/                                     0      1      0.0%   13.0
+  /care-plan-quote-calculator/                                 0      1      0.0%   7.0
+  /cash-on-cash-return-calculator/                             0      1      0.0%   16.0
+  /cash-runway-calculator/                                     0      1      0.0%   86.0
+  /chair-utilization-calculator/                               0      2      0.0%   1.0
+  /client-hours-capacity-calculator/                           0      3      0.0%   4.0
+  /client-onboarding-fee-calculator/                           0      3      0.0%   7.0
+  /commission-calculator/                                      0      15     0.0%   67.0
+  /contact/                                                    0      4      0.0%   10.0
+  /contractor-markup-calculator/                               0      6      0.0%   71.5
+  /cost-per-edited-image-calculator/                           0      4      0.0%   6.8
+  /craft-pricing-calculator/                                   0      8      0.0%   36.1
+  /day-rate-to-salary/                                         0      3      0.0%   61.3
+  /deposit-split-calculator/                                   0      2      0.0%   8.0
+  /design-fee-calculator/                                      0      3      0.0%   8.0
+  /ecommerce/                                                  0      4      0.0%   3.0
+  /effective-hourly-rate/                                      0      1      0.0%   11.0
+  inspected 10/159 (65s)
+  inspected 20/159 (131s)
+  inspected 30/159 (203s)
+  inspected 40/159 (268s)
+  inspected 50/159 (332s)
+  inspected 60/159 (397s)
+  inspected 70/159 (463s)
+  inspected 80/159 (528s)
+  inspected 90/159 (593s)
+  inspected 100/159 (658s)
+  inspected 110/159 (723s)
+  inspected 120/159 (788s)
+  inspected 130/159 (852s)
+  inspected 140/159 (917s)
+  inspected 150/159 (983s)
+  inspected 159/159 (1042s)
+
+index coverage (URL Inspection, 159 sitemap urls): 151 indexed
+  151  Submitted and indexed
+    5  URL is unknown to Google
+    3  Discovered - currently not indexed
+  not indexed (8):
+    /guides/rental-property-numbers-explained/  URL is unknown to Google
+    /discount-calculator/  URL is unknown to Google
+    /early-payment-discount/  URL is unknown to Google
+    /extra-payment-calculator/  Discovered - currently not indexed
+    /net-profit-margin-calculator/  URL is unknown to Google
+    /print-markup-calculator/  Discovered - currently not indexed
+    /profit-split-calculator/  Discovered - currently not indexed
+    /revenue-goal-calculator/  URL is unknown to Google
+  rich result problems (2):
+    /  PASS 42 issue(s)
+    /kits/  PASS 42 issue(s)
+
+cloudflare page views, last 28 days: 
+  /                                                            30
+  /inventory-turnover-calculator/                              10
+  /guides/how-to-price-legal-work-at-a-small-firm/             10
+  /early-payment-discount/                                     10
+  /pay-raise-calculator/                                       10
+  /change-order-calculator/                                    10
+  /guides/what-a-hire-really-costs/                            10
+  /cash-on-cash-return-calculator/                             10
+  /retainer-calculator/                                        10
+  /deposit-split-calculator/                                   10
+  /property/                                                   10
+
+polar kits (ledger):
+  slug                                 price  units  gross
+  freelancer-finance-kit               12.00  1      0.00
+  freelance-pricing-kit                9.00   0      0.00
+  landlord-rent-tracker                12.00  0      0.00
+  saas-metrics-dashboard               14.00  0      0.00
+  online-seller-profit-tracker         12.00  0      0.00
+  team-cost-planner                    14.00  0      0.00
+  agency-quote-profit-tracker          14.00  0      0.00
+  small-business-finance-dashboard     14.00  0      0.00
+  loan-lease-comparison-workbook       12.00  0      0.00
+  trade-job-quote-workbook             12.00  0      0.00
+  event-catering-quote-workbook        12.00  0      0.00
+  restaurant-numbers-workbook          14.00  0      0.00
+  salon-pricing-workbook               12.00  0      0.00
+  bookkeeping-pricing-workbook         14.00  0      0.00
+  msp-contract-pricing-workbook        14.00  0      0.00
+  dental-practice-numbers-workbook     14.00  0      0.00
+  law-firm-pricing-workbook            14.00  0      0.00
+  staffing-agency-margin-workbook      14.00  0      0.00
+  home-care-pricing-workbook           14.00  0      0.00
+  interior-design-pricing-workbook     12.00  0      0.00
+  insurance-agency-numbers-workbook    14.00  0      0.00
+```
