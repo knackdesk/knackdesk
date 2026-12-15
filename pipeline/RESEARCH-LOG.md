@@ -1243,3 +1243,115 @@ polar kits (ledger):
   interior-design-pricing-workbook     12.00  0      0.00
   insurance-agency-numbers-workbook    14.00  0      0.00
 ```
+
+## 2026-12-15
+
+```
+search console querys 2026-11-15..2026-12-12: 
+  query                                                        clicks  impr   ctr    pos
+  blended rate in software industry                            0      1      0.0%   100.0
+  bookkeeping packages pricing calculator                      0      4      0.0%   86.3
+  cost of turnover                                             0      1      0.0%   55.0
+  employee turnover cost                                       0      1      0.0%   56.0
+  how to quote a house painting job                            0      1      0.0%   98.0
+  patient acquisition cost                                     0      6      0.0%   78.2
+  rent percentage of income                                    0      1      0.0%   74.0
+
+search console pages 2026-11-15..2026-12-12: 
+  page                                                         clicks  impr   ctr    pos
+  /                                                            0      8      0.0%   3.1
+  /about/                                                      0      4      0.0%   7.0
+  /billable-hours-calculator/                                  0      1      0.0%   10.0
+  /blended-rate-calculator/                                    0      1      0.0%   100.0
+  /bookkeeping-package-price-calculator/                       0      4      0.0%   86.3
+  /cac-payback-calculator/                                     0      1      0.0%   13.0
+  /caregiver-utilization-calculator/                           0      1      0.0%   7.0
+  /client-hours-capacity-calculator/                           0      3      0.0%   4.0
+  /client-onboarding-fee-calculator/                           0      4      0.0%   6.5
+  /contact/                                                    0      4      0.0%   10.0
+  /cost-per-edited-image-calculator/                           0      1      0.0%   7.0
+  /cost-per-new-patient-calculator/                            0      7      0.0%   67.6
+  /design-fee-calculator/                                      0      3      0.0%   8.0
+  /ecommerce/                                                  0      4      0.0%   3.0
+  /employee-turnover-cost-calculator/                          0      2      0.0%   55.5
+  /event-budget-calculator/                                    0      3      0.0%   10.0
+  /guarantee-rebate-reserve-calculator/                        0      3      0.0%   9.0
+  /guides/what-a-hire-really-costs/                            0      1      0.0%   2.0
+  /hourly-vs-percentage-fee-calculator/                        0      3      0.0%   3.0
+  /invoicing/                                                  0      4      0.0%   5.0
+  /kits/                                                       0      4      0.0%   8.0
+  /painting-quote-calculator/                                  0      1      0.0%   98.0
+  /pay-raise-calculator/                                       0      1      0.0%   9.0
+  /photography-package-price-calculator/                       0      3      0.0%   2.0
+  /planning/                                                   0      4      0.0%   6.0
+  inspected 10/159 (64s)
+  inspected 20/159 (129s)
+  inspected 30/159 (194s)
+  inspected 40/159 (258s)
+  inspected 50/159 (321s)
+  inspected 60/159 (385s)
+  inspected 70/159 (449s)
+  inspected 80/159 (516s)
+  inspected 90/159 (579s)
+  inspected 100/159 (642s)
+  inspected 110/159 (706s)
+  inspected 120/159 (769s)
+  inspected 130/159 (832s)
+  inspected 140/159 (896s)
+  inspected 150/159 (959s)
+  inspected 159/159 (1016s)
+
+index coverage (URL Inspection, 159 sitemap urls): 151 indexed
+  151  Submitted and indexed
+    7  Discovered - currently not indexed
+    1  URL is unknown to Google
+  not indexed (8):
+    /guides/rental-property-numbers-explained/  Discovered - currently not indexed
+    /discount-calculator/  Discovered - currently not indexed
+    /early-payment-discount/  Discovered - currently not indexed
+    /extra-payment-calculator/  Discovered - currently not indexed
+    /net-profit-margin-calculator/  URL is unknown to Google
+    /print-markup-calculator/  Discovered - currently not indexed
+    /profit-split-calculator/  Discovered - currently not indexed
+    /revenue-goal-calculator/  Discovered - currently not indexed
+  rich result problems (2):
+    /  PASS 42 issue(s)
+    /kits/  PASS 42 issue(s)
+
+cloudflare page views, last 28 days: 
+  /                                                            30
+  /inventory-turnover-calculator/                              10
+  /contact/                                                    10
+  /guides/how-to-price-legal-work-at-a-small-firm/             10
+  /early-payment-discount/                                     10
+  /pay-raise-calculator/                                       10
+  /guides/what-a-hire-really-costs/                            10
+  /cash-on-cash-return-calculator/                             10
+  /retainer-calculator/                                        10
+  /deposit-split-calculator/                                   10
+  /property/                                                   10
+
+polar kits (ledger):
+  slug                                 price  units  gross
+  freelancer-finance-kit               12.00  1      0.00
+  freelance-pricing-kit                9.00   0      0.00
+  landlord-rent-tracker                12.00  0      0.00
+  saas-metrics-dashboard               14.00  0      0.00
+  online-seller-profit-tracker         12.00  0      0.00
+  team-cost-planner                    14.00  0      0.00
+  agency-quote-profit-tracker          14.00  0      0.00
+  small-business-finance-dashboard     14.00  0      0.00
+  loan-lease-comparison-workbook       12.00  0      0.00
+  trade-job-quote-workbook             12.00  0      0.00
+  event-catering-quote-workbook        12.00  0      0.00
+  restaurant-numbers-workbook          14.00  0      0.00
+  salon-pricing-workbook               12.00  0      0.00
+  bookkeeping-pricing-workbook         14.00  0      0.00
+  msp-contract-pricing-workbook        14.00  0      0.00
+  dental-practice-numbers-workbook     14.00  0      0.00
+  law-firm-pricing-workbook            14.00  0      0.00
+  staffing-agency-margin-workbook      14.00  0      0.00
+  home-care-pricing-workbook           14.00  0      0.00
+  interior-design-pricing-workbook     12.00  0      0.00
+  insurance-agency-numbers-workbook    14.00  0      0.00
+```
